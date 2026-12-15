@@ -21,7 +21,7 @@ body{overflow:hidden}.app{min-height:100svh;position:relative;background:radial-
 <body>
 <main class="app">
  <div class="top"><span>Our little forever</span><span class="counter" id="counter">01 / 08</span></div>
- <a class="music" href="https://www.youtube.com/results?search_query=George+Benson+Nothing%27s+Gonna+Change+My+Love+For+You+official" target="_blank" rel="noopener">♫ Dengarkan lagu kita</a>
+ <a class="music" href="https://www.youtube.com/results?search_query=George+Benson+Nothing%27s+Gonna+Change+My+Love+For+You+official" target="_blank" rel="noopener">♫ Putar lagu kita</a>
  <section class="slides" aria-live="polite">
   <article class="slide active">
    <div class="photo-wrap"><img class="photo" src="foto-1.jpg" alt="Foto berdua di acara seni"></div>
@@ -68,3 +68,50 @@ document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(current+1);
 let startX=0;document.querySelector('.slides').addEventListener('touchstart',e=>{startX=e.changedTouches[0].screenX},{passive:true});document.querySelector('.slides').addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-startX;if(Math.abs(dx)>55)show(current+(dx<0?1:-1))},{passive:true});
 </script>
 </body></html>
+const musicPlayer = document.getElementById('musicPlayer');
+const musicBtn = document.getElementById('musicBtn');
+
+let musicStarted = false;
+let musicPlaying = false;
+
+function startMusic() {
+  if (!musicStarted) {
+    musicPlayer.contentWindow.postMessage(
+      JSON.stringify({
+        event: 'command',
+        func: 'playVideo',
+        args: []
+      }),
+      '*'
+    );
+
+    musicStarted = true;
+    musicPlaying = true;
+    musicBtn.textContent = '♫ Musik menyala';
+  }
+}
+
+musicBtn.addEventListener('click', () => {
+  if (!musicStarted) {
+    startMusic();
+  } else {
+    const command = musicPlaying ? 'pauseVideo' : 'playVideo';
+
+    musicPlayer.contentWindow.postMessage(
+      JSON.stringify({
+        event: 'command',
+        func: command,
+        args: []
+      }),
+      '*'
+    );
+
+    musicPlaying = !musicPlaying;
+    musicBtn.textContent = musicPlaying
+      ? '♫ Musik menyala'
+      : '♫ Putar lagu kita';
+  }
+});
+
+document.getElementById('next').addEventListener('click', startMusic);
+document.getElementById('prev').addEventListener('click', startMusic);
