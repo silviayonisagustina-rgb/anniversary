@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171313">
+<title>Satu Tahun Kita — Anniversary</title>
+<style>
+:root{--bg:#171313;--cream:#f5eee4;--gold:#c9a96e;--muted:#c9beb1;--rose:#9d6e70}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif}
+body{overflow:hidden}.app{min-height:100svh;position:relative;background:radial-gradient(ellipse at 50% 10%,#392829 0%,#171313 60%)}
+.top{position:absolute;z-index:5;top:0;left:0;right:0;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;color:var(--gold);font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+.counter{color:#d8c9b4;letter-spacing:2px}.slides{height:100svh;position:relative}.slide{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.85fr);align-items:center;gap:clamp(20px,5vw,76px);padding:70px clamp(22px,8vw,110px) 86px;opacity:0;transform:translateX(24px);pointer-events:none;transition:opacity .65s ease,transform .65s ease}
+.slide.active{opacity:1;transform:none;pointer-events:auto}.photo-wrap{height:min(72svh,760px);width:100%;display:flex;align-items:center;justify-content:center;position:relative}.photo-wrap:before{content:"";position:absolute;inset:12px -12px -12px 12px;border:1px solid #b99a69;opacity:.65}.photo{position:relative;z-index:1;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;box-shadow:0 20px 60px #0009;border:7px solid #eee5d9}
+.copy{max-width:510px}.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:18px}.copy h1{font-size:clamp(34px,5vw,64px);font-weight:400;line-height:1.04;margin:0 0 22px}.copy p{font-size:clamp(16px,1.55vw,20px);line-height:1.8;color:#ded4c8;margin:0}.rule{width:64px;height:1px;background:var(--gold);margin:25px 0}.final{grid-template-columns:minmax(0,1fr) minmax(280px,.85fr)}.final .copy h1{font-size:clamp(30px,4vw,52px)}.final .copy p{font-size:clamp(16px,1.4vw,19px)}
+.controls{position:absolute;z-index:6;bottom:22px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:20px}.nav{border:1px solid #8c7657;color:var(--cream);background:#211b1b;padding:11px 17px;border-radius:2px;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;cursor:pointer}.nav:hover{background:#40302e}.dots{display:flex;gap:7px}.dot{width:6px;height:6px;border:0;border-radius:50%;padding:0;background:#75665b;cursor:pointer}.dot.active{background:var(--gold);transform:scale(1.35)}
+.music{position:absolute;z-index:7;right:20px;top:58px;border:1px solid #8c7657;color:var(--cream);background:#211b1bdd;padding:10px 13px;text-decoration:none;font:10px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase}.music:hover{background:#40302e}.hint{position:absolute;bottom:31px;left:22px;color:#9f9184;font:10px Arial,sans-serif;letter-spacing:1.5px}
+@media(max-width:700px){body{overflow:hidden}.top{padding:15px}.music{top:48px;right:14px;font-size:9px}.slide,.final{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:18px;padding:82px 24px 92px;align-content:center}.photo-wrap{height: min(48svh,520px);min-height:220px}.photo{max-height:100%;max-width:100%;border-width:5px}.photo-wrap:before{inset:8px -7px -8px 7px}.copy{max-width:600px;text-align:center;margin:auto}.eyebrow{margin-bottom:10px;font-size:9px;letter-spacing:3px}.copy h1{font-size:clamp(28px,8vw,42px);margin-bottom:12px}.copy p{font-size:14px;line-height:1.55}.rule{margin:13px auto;width:45px}.final .copy h1{font-size:clamp(25px,7vw,36px)}.final .copy p{font-size:13px}.controls{bottom:14px;gap:12px}.nav{padding:10px 12px;font-size:9px}.hint{display:none}}
+@media(prefers-reduced-motion:reduce){.slide{transition:none}}
+</style>
+</head>
+<body>
+<main class="app">
+ <div class="top"><span>Our little forever</span><span class="counter" id="counter">01 / 08</span></div>
+ <a class="music" href="https://www.youtube.com/results?search_query=George+Benson+Nothing%27s+Gonna+Change+My+Love+For+You+official" target="_blank" rel="noopener">♫ Dengarkan lagu kita</a>
+ <section class="slides" aria-live="polite">
+  <article class="slide active">
+   <div class="photo-wrap"><img class="photo" src="foto/foto-1.jpg" alt="Foto berdua di acara seni"></div>
+   <div class="copy"><div class="eyebrow">25 Februari 2026 · kisah kita</div><h1>Satu Tahun, Sejuta Cerita</h1><div class="rule"></div><p>Hari ini bukan sekadar tentang angka satu. Ini tentang dua hati yang memilih untuk tetap berjalan bersama, meski perjalanan kita tidak selalu mudah. Selamat satu tahun untuk kita.</p></div>
+  </article>
+  <article class="slide">
+   <div class="photo-wrap"><img class="photo" src="foto/foto-2.jpg" alt="Foto berdua di tepi danau"></div>
+   <div class="copy"><div class="eyebrow">Bab 02 · awal perjalanan</div><h1>Dari Sederhana, Jadi Berharga</h1><div class="rule"></div><p>Kita memulai semuanya dengan cara sederhana. Ada tawa, cerita, dan harapan-harapan kecil. Saat itu mungkin kita belum tahu sejauh apa perjalanan ini, tetapi kita sepakat untuk saling mengenal dan mencoba.</p></div>
+  </article>
+  <article class="slide">
+   <div class="photo-wrap"><img class="photo" src="foto/foto-3.jpg" alt="Momen bersama dengan buket bunga"></div>
+   <div class="copy"><div class="eyebrow">Bab 03 · hal-hal kecil</div><h1>Bahagia yang Kita Rawat</h1><div class="rule"></div><p>Ada banyak momen kecil yang akhirnya menjadi kenangan besar. Perhatian sederhana, kejutan, dan waktu yang kita luangkan. Dari hal-hal itu, kita belajar bahwa cinta bukan hanya kata-kata, tetapi juga usaha untuk hadir.</p></div>
+  </article>
+  <article class="slide">
+   <div class="photo-wrap"><img class="photo" src="foto/foto-4.jpg" alt="Foto selfie berdua"></div>
+   <div class="copy"><div class="eyebrow">Bab 04 · tidak selalu mudah</div><h1>Kita Pernah Lelah</h1><div class="rule"></div><p>Tidak semua hari dipenuhi senyum. Ada salah paham, perbedaan, dan kata-kata yang mungkin pernah membuat hati terluka. Kita pernah lelah, tetapi dari setiap keadaan itu kita belajar untuk mendengar dan memahami.</p></div>
+  </article>
+  <article class="slide">
+   <div class="photo-wrap"><img class="photo" src="foto/foto-5.jpg" alt="Foto berdua pada malam hari"></div>
+   <div class="copy"><div class="eyebrow">Bab 05 · badai dan rintangan</div><h1>Berkali-kali Diuji</h1><div class="rule"></div><p>Jalan menuju satu tahun ini tidak selalu tenang. Ada badai yang datang, keadaan yang menguji, dan hari-hari ketika semuanya terasa berat. Namun kita berusaha melewatinya satu per satu, dengan belajar memperbaiki diri dan menjaga kepercayaan.</p></div>
+  </article>
+  <article class="slide">
+   <div class="photo-wrap"><img class="photo" src="foto/foto-6.jpg" alt="Foto berdua tersenyum"></div>
+   <div class="copy"><div class="eyebrow">Bab 06 · memilih bertahan</div><h1>Pelan-Pelan, Kita Bertumbuh</h1><div class="rule"></div><p>Kita tidak selalu punya jawaban untuk setiap masalah. Tetapi kita belajar bahwa hubungan perlu dijaga oleh dua orang: saling menghargai, meminta maaf, memberi ruang, dan terus berusaha menjadi lebih baik. Terima kasih karena masih mau berproses bersama.</p></div>
+  </article>
+  <article class="slide">
+   <div class="photo-wrap"><img class="photo" src="foto/foto-7.jpg" alt="Foto berdua di depan cermin"></div>
+   <div class="copy"><div class="eyebrow">Bab 07 · sejauh ini</div><h1>Setahun yang Penuh Arti</h1><div class="rule"></div><p>Kalau kita menoleh ke belakang, ada begitu banyak hal yang sudah kita lewati. Tidak semuanya sempurna, tetapi semuanya mengajarkan sesuatu. Semoga setelah ini kita tetap punya keberanian untuk tumbuh, saling mendukung, dan menciptakan cerita yang lebih baik.</p></div>
+  </article>
+  <article class="slide final">
+   <div class="photo-wrap"><img class="photo" src="foto/foto-8.jpg" alt="Foto bersama di pinggir sawah"></div>
+   <div class="copy"><div class="eyebrow">Bab 08 · foto pertama kita</div><h1>Untuk Kita, Selalu</h1><div class="rule"></div><p>terimakasih sayang karna sudah hidup untukku dan selalu bertahan untuk menyayangi ku kebahagiaan mu akan selalu menjadi kebahagiaan ku</p><div class="rule"></div><p style="color:var(--gold);font-style:italic">Selamat anniversary satu tahun. Semoga kisah kita terus dipenuhi hal baik.</p></div>
+  </article>
+ </section>
+ <div class="hint">GUNAKAN TOMBOL UNTUK MELANJUTKAN CERITA</div>
+ <div class="controls"><button class="nav" id="prev" type="button">← Sebelumnya</button><div class="dots" id="dots" aria-label="Pilih slide"></div><button class="nav" id="next" type="button">Selanjutnya →</button></div>
+</main>
+<script>
+const slides=[...document.querySelectorAll('.slide')], dots=document.getElementById('dots'), counter=document.getElementById('counter');let current=0;
+slides.forEach((_,i)=>{const b=document.createElement('button');b.className='dot'+(i===0?' active':'');b.type='button';b.setAttribute('aria-label','Buka slide '+(i+1));b.addEventListener('click',()=>show(i));dots.appendChild(b)});
+function show(i){current=(i+slides.length)%slides.length;slides.forEach((s,n)=>s.classList.toggle('active',n===current));[...dots.children].forEach((d,n)=>d.classList.toggle('active',n===current));counter.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');document.getElementById('prev').textContent=current===0?'← Awal':'← Sebelumnya';document.getElementById('next').textContent=current===slides.length-1?'Ulangi cerita ↻':'Selanjutnya →'}
+document.getElementById('prev').addEventListener('click',()=>show(current-1));document.getElementById('next').addEventListener('click',()=>show(current===slides.length-1?0:current+1));
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(current+1);if(e.key==='ArrowLeft')show(current-1)});
+let startX=0;document.querySelector('.slides').addEventListener('touchstart',e=>{startX=e.changedTouches[0].screenX},{passive:true});document.querySelector('.slides').addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-startX;if(Math.abs(dx)>55)show(current+(dx<0?1:-1))},{passive:true});
+</script>
+</body></html>
